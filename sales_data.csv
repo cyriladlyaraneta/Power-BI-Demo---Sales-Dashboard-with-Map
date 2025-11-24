@@ -1,0 +1,11 @@
+OrderID,Date,Product,Category,Quantity,UnitPrice,TotalSales,Region
+1001,2024-01-02,Running Shoes,Footwear,3,65,195,East
+1002,2024-01-05,Sandals,Footwear,2,25,50,West
+1003,2024-01-06,Backpack,Accessories,1,40,40,South
+1004,2024-01-07,Hoodie,Apparel,4,30,120,North
+1005,2024-01-07,Sunglasses,Accessories,2,20,40,East
+1006,2024-01-08,T-Shirt,Apparel,5,15,75,West
+1007,2024-01-09,Running Shoes,Footwear,1,65,65,East
+1008,2024-01-10,Hat,Apparel,3,18,54,South
+1009,2024-01-10,Watch,Accessories,1,120,120,North
+1010,2024-01-11,Socks,Apparel,6,5,30,East
